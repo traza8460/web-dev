@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @keyframes light1{
+            0%, 33.33%{background-color: red;}
+            33.34%, 100%{background-color: black;}
+        }
+        @keyframes light2{
+            0%, 33.33%, 66.67%, 100%{background-color: black;}
+            33.34%, 66.66%{background-color: yellow;}
+        }
+        @keyframes light3{
+            0%, 66.66%{background-color: black;}
+            66.67%, 100%{background-color: rgb(19, 184, 19);}
+        }
+        .container1{
+            height:740px;
+            width: 40%;
+            background-color:#03001e;
+            box-shadow: 0 0 20px 10px rgb(143, 41, 194);
+            margin: auto;
+        }
+        .box1, .box2, .box3{
+            height: 246.67px;
+            width: 246.67px;
+            background-color: black;
+            margin: 0 auto;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 246.67px;
+            animation-duration: 9s;
+            animation-timing-function: steps(1, end);
+            animation-iteration-count: infinite;
+        }
+        .box1{
+            animation-name: light1;
+        }
+        .box2{
+            animation-name: light2;
+        }
+        .box3{
+            animation-name: light3;
+        }
+        body{
+            background-color: #03001e;
+        }
+    </style>
+</head>
+<body>
+    <div class="container1">
+        <div class="box1">Light 1</div>
+        <div class="box2">Light 2</div>
+        <div class="box3">Light 3</div>
+    </div>
+</body>
+</html>
