@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+        body {
+            background-color: #18080d;
+            margin: 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 200px);
+            justify-content: center;
+            gap: 20px;
+        }
+        .letter-box {
+            height: 200px;
+            width: 200px;
+            box-sizing: border-box;
+            border: 2px solid black;
+            background-color: lightgray;
+            text-align: center;
+        }
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit:contain;
+        }
+        .card-actions {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-top: 8px;
+        }
+        @media (max-width: 680px) {
+            .grid {
+                grid-template-columns: repeat(2, 200px);
+            }
+        }
+        @media (max-width: 460px) {
+            .grid {
+                grid-template-columns: 200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="grid">
+        <section>
+            <div class="letter-box"><img id="image-a" src="alphabets/Screenshot 2026-12-07 at 10.28.13 AM.png" alt="A"></div>
+            <div class="card-actions">
+                <button type="button" onclick="hideImage('image-a')">Hide</button>
+                <button type="button" onclick="showImage('image-a')">Show</button>
+                <button type="button" onclick="speakLetter('A')">Voice</button>
+            </div>
+        </section>
+        <section>
+            <div class="letter-box"><img id="image-b" src="alphabets/Screenshot 2026-12-07 at 10.28.18 AM.png" alt="B"></div>
+            <div class="card-actions">
+                <button type="button" onclick="hideImage('image-b')">Hide</button>
+                <button type="button" onclick="showImage('image-b')">Show</button>
+                <button type="button" onclick="speakLetter('B')">Voice</button>
+            </div>
+        </section>
+        <section>
+            <div class="letter-box"><img id="image-c" src="alphabets/Screenshot 2026-12-07 at 10.28.22 AM.png" alt="C"></div>
+            <div class="card-actions">
+                <button type="button" onclick="hideImage('image-c')">Hide</button>
+                <button type="button" onclick="showImage('image-c')">Show</button>
+                <button type="button" onclick="speakLetter('C')">Voice</button>
+            </div>
+        </section>
+        <section>
+            <div class="letter-box"><img id="image-d" src="alphabets/Screenshot 2026-12-07 at 10.28.25 AM.png" alt="D"></div>
+            <div class="card-actions">
+                <button type="button" onclick="hideImage('image-d')">Hide</button>
+                <button type="button" onclick="showImage('image-d')">Show</button>
+                <button type="button" onclick="speakLetter('D')">Voice</button>
+            </div>
+        </section>
+        <section>
+            <div class="letter-box"><img id="image-e" src="alphabets/Screenshot 2026-12-07 at 10.28.29 AM.png" alt="E"></div>
+            <div class="card-actions">
+                <button type="button" onclick="hideImage('image-e')">Hide</button>
+                <button type="button" onclick="showImage('image-e')">Show</button>
+                <button type="button" onclick="speakLetter('E')">Voice</button>
+            </div>
+        </section>
+        <section>
+            <div class="letter-box"><img id="image-f" src="alphabets/Screenshot 2026-12-07 at 10.28.33 AM.png" alt="F"></div>
+            <div class="card-actions">
+                <button type="button" onclick="hideImage('image-f')">Hide</button>
+                <button type="button" onclick="showImage('image-f')">Show</button>
+                <button type="button" onclick="speakLetter('F')">Voice</button>
+            </div>
+        </section>
+        <section>
+            <div class="letter-box"><img id="image-g" src="alphabets/Screenshot 2026-12-07 at 10.28.46 AM.png" alt="G"></div>
+            <div class="card-actions">
+                <button type="button" onclick="hideImage('image-g')">Hide</button>
+                <button type="button" onclick="showImage('image-g')">Show</button>
+                <button type="button" onclick="speakLetter('G')">Voice</button>
+            </div>
+        </section>
+        <section>
+            <div class="letter-box"><img id="image-h" src="alphabets/Screenshot 2026-12-07 at 10.28.50 AM.png" alt="H"></div>
+            <div class="card-actions">
+                <button type="button" onclick="hideImage('image-h')">Hide</button>
+                <button type="button" onclick="showImage('image-h')">Show</button>
+                <button type="button" onclick="speakLetter('H')">Voice</button>
+            </div>
+        </section>
+        <section>
+            <div class="letter-box"><img id="image-i" src="alphabets/Screenshot 2026-12-07 at 10.28.53 AM.png" alt="I"></div>
+            <div class="card-actions">
+                <button type="button" onclick="hideImage('image-i')">Hide</button>
+                <button type="button" onclick="showImage('image-i')">Show</button>
+                <button type="button" onclick="speakLetter('I')">Voice</button>
+            </div>
+        </section>
+    </main>
+    <script>
+        function hideImage(imageId) {
+            document.getElementById(imageId).hidden = true;
+        }
+
+        function showImage(imageId) {
+            document.getElementById(imageId).hidden = false;
+        }
+
+        function speakLetter(letter) {
+            const voice = new SpeechSynthesisUtterance(letter);
+            voice.lang = "en-US";
+            window.speechSynthesis.speak(voice);
+        }
+    </script>
+</body>
+</html>
