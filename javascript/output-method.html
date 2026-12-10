@@ -5,6 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Output Methods</title>
     <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
         button{
             padding: 10px;
             margin: 10px;
@@ -16,17 +21,38 @@
 <body>
     <button onclick="alert('Hello JavaScript!')">Show Alert</button>
     <button onclick="console.log('Are you sure you want to delete this?')">Print On Console</button>
-    <script>document.write("<h1>Welcome to JavaScript!</h1>");</script>
     <p id="demo">Hello Raza</p>
-    <script>document.getElementById("demo").innerHTML = "<h2>Hello <i>Sunnny!</i></h2>";</script>
     <p id="msg">Hello Students!</p>
-    <script>document.getElementById("msg").textContent =" <h1>Yes Sir!</h1>";</script>
-    <script>let name = "Tausif";
-            let age = 20;
-            console.log(name);
-            console.log(age);</script>
-            <script>
-            var myname = "Tausif";
-            console.log(myname);</script>
+    <script>
+    document.write("<h1>Welcome to JavaScript!</h1>");
+    document.getElementById("demo").innerHTML = "<h2>Hello <i>Sunnny!</i></h2>";
+    document.getElementById("msg").textContent =" <h1>Yes <i>Sir!</i></h1>";
+    // let name = "Tausif";
+    // let age = 20;
+    // console.log(name);
+    // console.log(age);
+    // var myname = "Tausif";
+    // var myname = "Amit";
+    // console.log(myname);
+    // const college = "ABC College";
+    // college = "XYZ College";
+    // console.log(college);
+    let name = "Raza";
+    console.log(name);
+    let age =20;
+    let price=100;
+    console.log(age);
+    console.log(price);
+    let isStudent = true;
+    console.log(isStudent);
+    let town="siwan";
+    console.log("Print town",town);
+    let result = null;
+    console.log(result); 
+    let bigNumber = 12345678901234567890n;
+    console.log(bigNumber);
+    let id = Symbol("id");
+    console.log(id);
+    </script>
 </body>
 </html>
